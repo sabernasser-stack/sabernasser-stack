@@ -8,6 +8,10 @@
   <a href="https://www.linkedin.com/in/saber-nasser-b3685740b">LinkedIn</a>
 </p>
 
+<p align="center">
+  <img src="preview.gif" width="640" alt="Aurum Kitchen, one of the projects below: the hero photograph changing, then the three signature plates" />
+</p>
+
 ---
 
 I build clean, fast front-ends and the interfaces around them: responsive landing pages, store fronts, and small web apps that work on a phone first. I care about the details that make a page feel finished, layout, spacing, loading states, and what happens when the network is slow.
