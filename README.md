@@ -27,12 +27,20 @@ Also: responsive layout, accessibility basics, PWA / offline pages, and UI desig
 
 ### Selected work
 
+Ten small projects, each one self-contained and running without a build step.
+
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [nexus-studio](https://github.com/sabernasser-stack/nexus-studio) · [live](https://sabernasser-stack.github.io/nexus-studio/) | Arabic studio site with an interactive price calculator plus an installable offline web app (prayer times, tasks) | HTML, CSS, JS, PWA |
 | [sofra](https://github.com/sabernasser-stack/sofra) · [live](https://sabernasser-stack.github.io/sofra/) | Home-kitchen menu with a cart drawer and a WhatsApp checkout that builds the order message | HTML, CSS, JS |
 | [sanad-clinic](https://github.com/sabernasser-stack/sanad-clinic) · [live](https://sabernasser-stack.github.io/sanad-clinic/) | Dental clinic landing page with a validated booking form that opens WhatsApp | HTML, CSS, JS |
 | [loopdesk](https://github.com/sabernasser-stack/loopdesk) · [live](https://sabernasser-stack.github.io/loopdesk/) | SaaS product landing page: pricing toggle, FAQ, in-page app preview | HTML, CSS, JS |
+| [lantern-cinema](https://github.com/sabernasser-stack/lantern-cinema) · [live](https://sabernasser-stack.github.io/lantern-cinema/) | Cinema booking flow: films, showtimes, seat map, live totals | HTML, CSS, JS |
+| [trackline](https://github.com/sabernasser-stack/trackline) · [live](https://sabernasser-stack.github.io/trackline/) | Parcel tracking page with a progress line and scan history | HTML, CSS, JS |
+| [meridian-daily](https://github.com/sabernasser-stack/meridian-daily) · [live](https://sabernasser-stack.github.io/meridian-daily/) | News front page with section filtering and editorial typography | HTML, CSS, JS |
+| [due-invoice](https://github.com/sabernasser-stack/due-invoice) · [live](https://sabernasser-stack.github.io/due-invoice/) | Invoice builder with live totals and a print/PDF stylesheet | HTML, CSS, JS |
+| [swatch](https://github.com/sabernasser-stack/swatch) · [live](https://sabernasser-stack.github.io/swatch/) | Colour palette generator with locks and CSS variable export | HTML, CSS, JS |
+| [split-bill](https://github.com/sabernasser-stack/split-bill) · [live](https://sabernasser-stack.github.io/split-bill/) | Bill splitter with tips, uneven weights and rounding | HTML, CSS, JS |
 
 Each of those is a self-built demo made to show front-end work, not a client project. The README of each one says so.
 
