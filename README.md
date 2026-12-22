@@ -27,10 +27,12 @@ Also: responsive layout, accessibility basics, PWA / offline pages, and UI desig
 
 ### Selected work
 
-Ten small projects, each one self-contained and running without a build step.
+Twelve projects, each one self-contained and running without a build step.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [aurum-kitchen](https://github.com/sabernasser-stack/aurum-kitchen) · [live](https://sabernasser-stack.github.io/aurum-kitchen/) | Restaurant site in black and gold: 22-dish menu with filters and search, table reservation flow with live summary | HTML, CSS, JS |
+| [maison-noir](https://github.com/sabernasser-stack/maison-noir) · [live](https://sabernasser-stack.github.io/maison-noir/) | Perfume house in black and silver: nine fragrances, note-pyramid detail view, sizes and a three-vial discovery set | HTML, CSS, JS |
 | [nexus-studio](https://github.com/sabernasser-stack/nexus-studio) · [live](https://sabernasser-stack.github.io/nexus-studio/) | Arabic studio site with an interactive price calculator plus an installable offline web app (prayer times, tasks) | HTML, CSS, JS, PWA |
 | [sofra](https://github.com/sabernasser-stack/sofra) · [live](https://sabernasser-stack.github.io/sofra/) | Home-kitchen menu with a cart drawer and a WhatsApp checkout that builds the order message | HTML, CSS, JS |
 | [sanad-clinic](https://github.com/sabernasser-stack/sanad-clinic) · [live](https://sabernasser-stack.github.io/sanad-clinic/) | Dental clinic landing page with a validated booking form that opens WhatsApp | HTML, CSS, JS |
