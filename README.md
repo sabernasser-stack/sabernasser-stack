@@ -1,0 +1,47 @@
+<h1 align="center">Eng Saber</h1>
+<p align="center">Front-end developer &amp; UI designer · Beni Suef, Egypt</p>
+
+<p align="center">
+  <a href="https://mostaql.com/u/sabernasser">Mostaql</a> ·
+  <a href="https://www.fiverr.com/saber_nasser">Fiverr</a> ·
+  <a href="https://www.freelancer.com/u/sabernasser">Freelancer</a> ·
+  <a href="https://www.linkedin.com/in/saber-nasser-b3685740b">LinkedIn</a>
+</p>
+
+---
+
+I build clean, fast front-ends and the interfaces around them: responsive landing pages, store fronts, and small web apps that work on a phone first. I care about the details that make a page feel finished, layout, spacing, loading states, and what happens when the network is slow.
+
+Arabic (RTL) and English interfaces. No framework needed for most of the work: plain HTML, CSS and JavaScript, hand-written and readable.
+
+### What I work with
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+Also: responsive layout, accessibility basics, PWA / offline pages, and UI design in Figma.
+
+### Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [nexus-studio](https://github.com/sabernasser-stack/nexus-studio) | Arabic studio site with an interactive price calculator plus an installable offline web app (prayer times, tasks) | HTML, CSS, JS, PWA |
+| [sofra](https://github.com/sabernasser-stack/sofra) | Home-kitchen menu with a cart drawer and a WhatsApp checkout that builds the order message | HTML, CSS, JS |
+| [sanad-clinic](https://github.com/sabernasser-stack/sanad-clinic) | Dental clinic landing page with a validated booking form that opens WhatsApp | HTML, CSS, JS |
+| [loopdesk](https://github.com/sabernasser-stack/loopdesk) | SaaS product landing page: pricing toggle, FAQ, in-page app preview | HTML, CSS, JS |
+
+Each of those is a self-built demo made to show front-end work, not a client project. The README of each one says so.
+
+### Currently
+
+- Open to freelance front-end and UI work, remote.
+- Studying at a college of technology, and building in public as I go.
+
+### Contact
+
+- Email: sabernasser138@gmail.com
+- Mostaql: https://mostaql.com/u/sabernasser
