@@ -29,10 +29,10 @@ Also: responsive layout, accessibility basics, PWA / offline pages, and UI desig
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [nexus-studio](https://github.com/sabernasser-stack/nexus-studio) | Arabic studio site with an interactive price calculator plus an installable offline web app (prayer times, tasks) | HTML, CSS, JS, PWA |
-| [sofra](https://github.com/sabernasser-stack/sofra) | Home-kitchen menu with a cart drawer and a WhatsApp checkout that builds the order message | HTML, CSS, JS |
-| [sanad-clinic](https://github.com/sabernasser-stack/sanad-clinic) | Dental clinic landing page with a validated booking form that opens WhatsApp | HTML, CSS, JS |
-| [loopdesk](https://github.com/sabernasser-stack/loopdesk) | SaaS product landing page: pricing toggle, FAQ, in-page app preview | HTML, CSS, JS |
+| [nexus-studio](https://github.com/sabernasser-stack/nexus-studio) · [live](https://sabernasser-stack.github.io/nexus-studio/) | Arabic studio site with an interactive price calculator plus an installable offline web app (prayer times, tasks) | HTML, CSS, JS, PWA |
+| [sofra](https://github.com/sabernasser-stack/sofra) · [live](https://sabernasser-stack.github.io/sofra/) | Home-kitchen menu with a cart drawer and a WhatsApp checkout that builds the order message | HTML, CSS, JS |
+| [sanad-clinic](https://github.com/sabernasser-stack/sanad-clinic) · [live](https://sabernasser-stack.github.io/sanad-clinic/) | Dental clinic landing page with a validated booking form that opens WhatsApp | HTML, CSS, JS |
+| [loopdesk](https://github.com/sabernasser-stack/loopdesk) · [live](https://sabernasser-stack.github.io/loopdesk/) | SaaS product landing page: pricing toggle, FAQ, in-page app preview | HTML, CSS, JS |
 
 Each of those is a self-built demo made to show front-end work, not a client project. The README of each one says so.
 
