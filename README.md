@@ -53,7 +53,7 @@ Each of those is a self-built demo made to show front-end work, not a client pro
 ### Currently
 
 - Open to freelance front-end and UI work, remote.
-- Studying at a college of technology, and building in public as I go.
+- Computer Programming student, Higher Technological Institute, and building in public as I go.
 
 ### Contact
 
